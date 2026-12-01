@@ -23,8 +23,9 @@ Vite preposiela `/api` na backend. Voliteľné nastavenia sú v `.env.example`:
 
 Premenné `VITE_` sú súčasťou klientského balíka a nesmú obsahovať tajomstvá.
 Backend spustite podľa jeho README. Po jeho lokálnom seedovaní sú dostupné účty
-`customer@cinema.test`, `manager@cinema.test` a `admin@cinema.test` so spoločným
-heslom `CinemaDemo-2026!`. Registrácia vytvára zákazníka.
+`customer@cinema.test`, `manager@cinema.test` a `admin@cinema.test`, každý s vlastným
+krátkym demo heslom `user`, `manager` a `admin` (viď tabuľku v backend README).
+Registrácia vytvára zákazníka.
 
 ## Štruktúra
 
